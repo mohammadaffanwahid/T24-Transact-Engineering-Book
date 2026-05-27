@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Build outputs
+build/
+dist/
+target/
+*.jar
+*.class
+
+# Environment
+.env
+.env.local
+node_modules/
+package-lock.json
+yarn.lock
+
+# Temporary files
+*.tmp
+*.log
+.temp/
+temp/
+
+# IDE settings
+*.iml
+.vscode/settings.json
